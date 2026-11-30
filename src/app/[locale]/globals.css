@@ -1,0 +1,480 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Design tokens — tema "blueprint" (inspirado em kc1t.com)
+   Light = papel quente · Dark = quase preto (padrão)
+   ============================================================ */
+@layer base {
+  :root {
+    --ds-v2-bg: #f5f4f0;
+    --ds-v2-card: #ffffff;
+    --ds-v2-card2: #ededea;
+    --ds-v2-border: rgba(0, 0, 0, 0.08);
+    --ds-v2-border-hover: rgba(0, 0, 0, 0.16);
+    --ds-v2-nav-bg: rgba(245, 244, 240, 0.94);
+    --ds-v2-pill-bg: rgba(0, 0, 0, 0.04);
+    --ds-v2-cta-bg: #0f0e0c;
+    --ds-v2-cta-txt: #f5f4f0;
+    --ds-v2-muted: #888480;
+    --ds-v2-muted2: #b8b5b1;
+    --ds-content-primary: #0f0e0c;
+    --ds-content-secondary: #3a3836;
+    --ds-v2-sbar-bg: #f5f4f0;
+    --ds-v2-sbar-thumb: rgba(0, 0, 0, 0.1);
+    --ds-cursor-dot: rgba(15, 14, 12, 0.22);
+    --ds-cursor-glow: rgba(15, 14, 12, 0.05);
+    --ds-beat-glow: rgba(15, 14, 12, 0.06);
+    --ds-flame-rgb: 15, 14, 12;
+
+    /* Legado (componentes antigos) */
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 199 89% 48%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 199 89% 48%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --ds-v2-bg: #0a0a0a;
+    --ds-v2-card: #121212;
+    --ds-v2-card2: #181818;
+    --ds-v2-border: rgba(255, 255, 255, 0.07);
+    --ds-v2-border-hover: rgba(255, 255, 255, 0.14);
+    --ds-v2-nav-bg: rgba(14, 14, 14, 0.94);
+    --ds-v2-pill-bg: rgba(255, 255, 255, 0.04);
+    --ds-v2-cta-bg: #f0ece8;
+    --ds-v2-cta-txt: #0a0a0a;
+    --ds-v2-muted: #525252;
+    --ds-v2-muted2: #363636;
+    --ds-content-primary: #f0ece8;
+    --ds-content-secondary: #bcb8b4;
+    --ds-v2-sbar-bg: #0a0a0a;
+    --ds-v2-sbar-thumb: rgba(255, 255, 255, 0.07);
+    --ds-cursor-dot: rgba(240, 236, 232, 0.22);
+    --ds-cursor-glow: rgba(240, 236, 232, 0.055);
+    --ds-beat-glow: rgba(240, 236, 232, 0.09);
+    --ds-flame-rgb: 255, 255, 255;
+
+    /* Legado (componentes antigos) */
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 199 89% 48%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 199 89% 48%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--ds-v2-sbar-thumb) var(--ds-v2-sbar-bg);
+  }
+
+  /* As linhas full-bleed (200vw) não podem criar scroll horizontal */
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  html::-webkit-scrollbar {
+    width: 8px;
+  }
+  html::-webkit-scrollbar-track {
+    background: var(--ds-v2-sbar-bg);
+  }
+  html::-webkit-scrollbar-thumb {
+    background: var(--ds-v2-sbar-thumb);
+    border-radius: 100px;
+    border: 2px solid var(--ds-v2-sbar-bg);
+  }
+  html::-webkit-scrollbar-thumb:hover {
+    background: var(--ds-v2-border-hover);
+  }
+
+  body {
+    background-color: var(--ds-v2-bg);
+    color: var(--ds-content-primary);
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--ds-content-primary) 22%, transparent);
+  }
+}
+
+/* ============================================================
+   Efeitos assinatura do tema
+   ============================================================ */
+
+/* Linhas horizontais que vazam a coluna e cruzam a viewport inteira */
+.line-top,
+.line-bottom {
+  position: relative;
+}
+.line-top::before,
+.line-bottom::after {
+  content: '';
+  position: absolute;
+  left: -100vw;
+  z-index: 0;
+  pointer-events: none;
+  height: 1px;
+  width: 200vw;
+  background: var(--ds-v2-border);
+}
+.line-top::before {
+  top: 0;
+}
+.line-bottom::after {
+  bottom: 0;
+}
+
+/* Banda de listras diagonais entre seções */
+.stripe-band {
+  position: relative;
+}
+.stripe-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  left: -100vw;
+  z-index: 0;
+  pointer-events: none;
+  width: 200vw;
+  background-image: repeating-linear-gradient(
+    315deg,
+    var(--ds-v2-border) 0,
+    var(--ds-v2-border) 1px,
+    transparent 0,
+    transparent 50%
+  );
+  background-size: 10px 10px;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 50%, transparent);
+  mask-image: linear-gradient(180deg, transparent, #000 50%, transparent);
+}
+
+/* Preenchimento pontilhado (dither) no hover de botões circulares */
+@property --dither-fill {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 0%;
+}
+.dither,
+.dither-block {
+  position: relative;
+  isolation: isolate;
+}
+
+/* .dither define position:relative; preserva utilitários de posicionamento
+   quando combinado (ex.: o pill recolhido do dock usa .dither.fixed). */
+.dither.fixed,
+.dither-block.fixed {
+  position: fixed;
+}
+.dither {
+  overflow: hidden;
+}
+.dither::before,
+.dither-block::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: color-mix(in oklab, var(--ds-content-primary) 20%, transparent);
+  --dither-fill: 0%;
+  -webkit-mask-image: radial-gradient(circle at center, #000 46%, transparent 48%),
+    linear-gradient(
+      to top,
+      #000 0,
+      #000 calc(var(--dither-fill) - 14%),
+      rgba(0, 0, 0, 0.55) calc(var(--dither-fill) - 6%),
+      transparent var(--dither-fill)
+    );
+  mask-image: radial-gradient(circle at center, #000 46%, transparent 48%),
+    linear-gradient(
+      to top,
+      #000 0,
+      #000 calc(var(--dither-fill) - 14%),
+      rgba(0, 0, 0, 0.55) calc(var(--dither-fill) - 6%),
+      transparent var(--dither-fill)
+    );
+  -webkit-mask-size: 3px 3px, 100% 100%;
+  mask-size: 3px 3px, 100% 100%;
+  -webkit-mask-repeat: repeat, no-repeat;
+  mask-repeat: repeat, no-repeat;
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+  transition: --dither-fill 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dither:hover::before,
+.dither:focus-visible::before,
+.dither-block:hover::before,
+.dither-block:focus-visible::before {
+  --dither-fill: 118%;
+}
+.dither > *,
+.dither-block > * {
+  z-index: 1;
+}
+.dither > :not(.absolute):not(.fixed),
+.dither-block > :not(.absolute):not(.fixed) {
+  position: relative;
+}
+@media (prefers-reduced-motion: reduce) {
+  .dither::before,
+  .dither-block::before {
+    transition: none;
+  }
+}
+
+/* Revelação ao rolar (armado via IntersectionObserver) */
+.reveal.armed {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.armed.is-in {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal.armed {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Marquee infinito com fade nas bordas */
+.marquee {
+  --gap: 0.75rem;
+  --duration: 40s;
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+  gap: var(--gap);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #fff 8%, #fff 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #fff 8%, #fff 92%, transparent);
+}
+.marquee-group {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  min-width: 100%;
+  gap: var(--gap);
+  animation: marquee-scroll var(--duration) linear infinite;
+}
+@keyframes marquee-scroll {
+  to {
+    transform: translateX(-100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-group {
+    animation: none;
+  }
+}
+
+/* Links "elo" — sublinhado pontilhado */
+.elo {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--ds-v2-muted);
+  transition:
+    text-decoration-color 0.2s ease,
+    color 0.2s ease;
+}
+.elo:hover {
+  text-decoration-color: var(--ds-content-primary);
+}
+
+/* Background reativo ao mouse: glow + grelha de pontos que acende ao redor do cursor */
+.cursor-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.cursor-field.is-on {
+  opacity: 1;
+}
+.cursor-field-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    560px circle at var(--mx, 50%) var(--my, 40%),
+    var(--ds-cursor-glow),
+    transparent 65%
+  );
+}
+.cursor-field-grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(var(--ds-cursor-dot) 1px, transparent 1.4px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(
+    240px circle at var(--mx, 50%) var(--my, 40%),
+    #000 0%,
+    transparent 70%
+  );
+  mask-image: radial-gradient(
+    240px circle at var(--mx, 50%) var(--my, 40%),
+    #000 0%,
+    transparent 70%
+  );
+}
+
+/* Glow de background que pulsa com o grave da música, nascendo da chama */
+.beat-glow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(1100px circle at 100% 50%, var(--ds-beat-glow), transparent 72%);
+}
+
+/* Slider de volume do dock de som */
+.dock-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: var(--ds-v2-border);
+  outline: none;
+}
+.dock-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ds-content-primary);
+  cursor: pointer;
+}
+.dock-range::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border: none;
+  border-radius: 50%;
+  background: var(--ds-content-primary);
+  cursor: pointer;
+}
+
+/* Ruído de papel sutil por cima de tudo (não intercepta cliques) */
+.noise {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Logo carousel — esteira contínua da direita para a esquerda, 3 logos visíveis */
+.logo-carousel {
+  --logo-gap: 0.75rem;
+  --carousel-duration: 24s;
+}
+
+.logo-carousel--bare {
+  --logo-gap: 2.5rem;
+}
+
+.logo-carousel__viewport {
+  position: relative;
+  overflow: hidden;
+}
+
+.logo-carousel__track {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  animation: logo-carousel-scroll var(--carousel-duration, 24s) linear infinite;
+  will-change: transform;
+}
+
+.logo-carousel__track.is-paused,
+.logo-carousel__viewport:hover .logo-carousel__track {
+  animation-play-state: paused;
+}
+
+.logo-carousel__slide {
+  display: flex;
+  flex: 0 0 33.3333%;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 0 calc(var(--logo-gap) / 2);
+}
+
+@keyframes logo-carousel-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    /* Uma cópia completa da lista: n slides × 1/3 do viewport */
+    transform: translate3d(calc(-1 * var(--carousel-shift, 233.3333%)), 0, 0);
+  }
+}
+
+/* Sem movimento: lista estática com scroll horizontal e sem duplicados */
+@media (prefers-reduced-motion: reduce) {
+  .logo-carousel__viewport {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .logo-carousel__viewport::-webkit-scrollbar {
+    display: none;
+  }
+
+  .logo-carousel__track {
+    width: max-content;
+    animation: none;
+    transform: none !important;
+  }
+
+  .logo-carousel__slide {
+    flex: 0 0 auto;
+  }
+
+  .logo-carousel__slide[aria-hidden='true'] {
+    display: none;
+  }
+}

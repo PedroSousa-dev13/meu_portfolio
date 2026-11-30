@@ -1,0 +1,103 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "devLogs": "Dev Logs",
+    "journey": "Journey",
+    "contact": "Contact"
+  },
+  "header": {
+    "cta": "Get in touch",
+    "toggleTheme": "Toggle theme",
+    "toggleLocale": "Switch language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "kicker": "Portfolio",
+    "available": "Available for projects",
+    "base": "Base",
+    "localTime": "Local time",
+    "focus": "Focus",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch"
+  },
+  "sections": {
+    "projects": "What I build",
+    "alsoBuilt": "Also built",
+    "certifications": "Certifications",
+    "logs": "Dev Logs",
+    "journey": "Journey",
+    "experience": "Experience",
+    "education": "Education",
+    "offers": "How I can help",
+    "viewAll": "View all",
+    "contact": "Contact"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Everything I've built — open source, products and experiments.",
+    "liveDemo": "Demo",
+    "sourceCode": "Source",
+    "status": {
+      "active": "Active"
+    }
+  },
+  "certifications": {
+    "title": "Certifications",
+    "subtitle": "Verifiable credentials and achievements.",
+    "active": "Active",
+    "progress": "In progress",
+    "credential": "Credential"
+  },
+  "devLogs": {
+    "title": "Dev Logs",
+    "subtitle": "Learnings, experiments and processes — unfiltered.",
+    "readMore": "Read more"
+  },
+  "journey": {
+    "title": "Journey",
+    "subtitle": "The path so far — experience and education.",
+    "current": "Currently"
+  },
+  "offers": {
+    "viewOffer": "See the offer"
+  },
+  "contact": {
+    "title": "Let's talk?",
+    "subtitle": "Open to conversations about projects, mentoring and AI in your team.",
+    "sendMessage": "Send a message",
+    "messageSent": "Message sent!",
+    "info": "Contact info",
+    "location": "Location",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send",
+      "sending": "Sending...",
+      "success": "I'll get back to you soon.",
+      "another": "Send another message",
+      "error": "Failed to send. Try again.",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "you@email.com",
+      "subjectPlaceholder": "What is it about?",
+      "messagePlaceholder": "Your message..."
+    }
+  },
+  "footer": {
+    "heading": "Let's talk?",
+    "openTo": "Open to conversations about projects, mentoring and AI in your team.",
+    "builtWith": "Built with",
+    "backTop": "Back to top",
+    "marqueeHeadline": "BANDS",
+    "marqueeRegion": "carousel",
+    "marqueePlay": "Play the bands carousel",
+    "marqueePause": "Pause the bands carousel",
+    "marqueeStatusPlaying": "Bands carousel playing",
+    "marqueeStatusPaused": "Bands carousel paused",
+    "marqueeStatusReduced": "Autoplay disabled due to motion preferences"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "nav": {
+    "home": "Início",
+    "projects": "Projetos",
+    "certifications": "Certificações",
+    "devLogs": "Dev Logs",
+    "journey": "Trajetória",
+    "contact": "Contacto"
+  },
+  "header": {
+    "cta": "Contactar",
+    "toggleTheme": "Alternar tema",
+    "toggleLocale": "Alternar idioma",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu"
+  },
+  "hero": {
+    "kicker": "Portfólio",
+    "available": "Disponível para projetos",
+    "base": "Base",
+    "localTime": "Hora local",
+    "focus": "Foco",
+    "ctaProjects": "Ver projetos",
+    "ctaContact": "Contactar"
+  },
+  "sections": {
+    "projects": "O que eu construo",
+    "alsoBuilt": "Também construí",
+    "certifications": "Certificações",
+    "logs": "Dev Logs",
+    "journey": "Trajetória",
+    "experience": "Experiência",
+    "education": "Formação",
+    "offers": "Como eu posso ajudar",
+    "viewAll": "Ver todos",
+    "contact": "Contacto"
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Tudo o que construí — open source, produtos e experimentos.",
+    "liveDemo": "Demo",
+    "sourceCode": "Código",
+    "status": {
+      "active": "Ativo"
+    }
+  },
+  "certifications": {
+    "title": "Certificações",
+    "subtitle": "Credenciais e conquistas verificáveis.",
+    "active": "Ativa",
+    "progress": "Em progresso",
+    "credential": "Credencial"
+  },
+  "devLogs": {
+    "title": "Dev Logs",
+    "subtitle": "Aprendizagens, experimentos e processos — sem filtro.",
+    "readMore": "Ler mais"
+  },
+  "journey": {
+    "title": "Trajetória",
+    "subtitle": "O caminho até aqui — experiência profissional e formação académica.",
+    "current": "Atualmente"
+  },
+  "offers": {
+    "viewOffer": "Ver a oferta"
+  },
+  "contact": {
+    "title": "Vamos conversar?",
+    "subtitle": "Aberto a conversas sobre projetos, mentoria e IA na equipa.",
+    "sendMessage": "Enviar mensagem",
+    "messageSent": "Mensagem enviada!",
+    "info": "Informações de contacto",
+    "location": "Localização",
+    "form": {
+      "name": "Nome",
+      "email": "Email",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "submit": "Enviar",
+      "sending": "Enviando...",
+      "success": "Entrarei em contacto em breve.",
+      "another": "Enviar outra mensagem",
+      "error": "Erro ao enviar. Tente novamente.",
+      "namePlaceholder": "O seu nome",
+      "emailPlaceholder": "seu@email.com",
+      "subjectPlaceholder": "Assunto da mensagem",
+      "messagePlaceholder": "A sua mensagem..."
+    }
+  },
+  "footer": {
+    "heading": "Vamos conversar?",
+    "openTo": "Aberto a conversas sobre projetos, mentoria e IA na equipa.",
+    "builtWith": "Construído com",
+    "backTop": "Voltar ao topo",
+    "marqueeHeadline": "BANDAS",
+    "marqueeRegion": "carrossel",
+    "marqueePlay": "Reproduzir o carrossel de bandas",
+    "marqueePause": "Pausar o carrossel de bandas",
+    "marqueeStatusPlaying": "Carrossel de bandas em reprodução",
+    "marqueeStatusPaused": "Carrossel de bandas pausado",
+    "marqueeStatusReduced": "Reprodução automática desativada devido às preferências de movimento"
+  }
+}
