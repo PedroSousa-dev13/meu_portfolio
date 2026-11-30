@@ -1,82 +1,49 @@
 # Meu Portfolio
 
-Portfolio pessoal de Pedro Sousa (`@PedroSousa-dev13`), com identidade visual *blueprint*, temas claro/escuro, conteúdo PT/EN e uma faixa de logos de bandas com player de música.
+**Pedro Sousa · Backend Developer · Portugal**
 
-## Stack
+[Ver o portfolio](https://pedrosousa-dev13.github.io/meu_portfolio/) · [GitHub](https://github.com/PedroSousa-dev13)
 
-- **Next.js 14** (App Router, export estático)
-- **TypeScript** (strict), **Tailwind CSS 3**
-- **next-intl** (PT / EN), **next-themes** (dark por omissão)
-- **lucide-react** (ícones), **clsx** + **tailwind-merge**
+---
 
-## Estrutura
+## Sobre
 
-```
-src/
-├── app/
-│   ├── [locale]/           # rotas localizadas (pt / en)
-│   │   ├── page.tsx        # home
-│   │   ├── projects/       # projetos
-│   │   ├── certifications/
-│   │   ├── dev-logs/       # lista + artigos markdown ([slug])
-│   │   ├── journey/
-│   │   ├── contact/
-│   │   ├── playlist/       # playlist de metal
-│   │   ├── layout.tsx      # html/body, fontes, providers, som
-│   │   └── globals.css     # tema blueprint
-│   ├── page.tsx            # redirect estático para /pt/
-│   └── layout.tsx          # root layout
-├── components/
-│   ├── blueprint/          # PageShell, Section, Pill, Reveal, etc.
-│   ├── layout/             # Header, Footer, SectionTree, BandCarousel
-│   ├── providers/          # tema + i18n
-│   ├── sections/           # Hero, Projects, Certifications, etc.
-│   └── sound/              # SoundDock, SoundFlame
-├── lib/
-│   ├── data.ts             # TODO o conteúdo editorial (fonte de verdade)
-│   ├── soundEngine.ts      # estado partilhado do som
-│   └── utils.ts            # cn()
-├── messages/               # pt.json / en.json (textos de UI)
-├── i18n.ts
-public/logos/carousel/      # logos das bandas (dark/light)
-```
+Este é o meu portfolio. Comecei por usar outro site como base porque gostei da forma como estava organizado — da clareza da navegação, da divisão por secções e da maneira simples como a informação era apresentada. A partir daí fui adaptando tudo à minha maneira.
 
-## Desenvolvimento
+Ao longo do caminho acrescentei também alguns pontos da minha personalidade: o gosto por metal, um visual de desenho técnico (tipo blueprint) em vez do típico portfolio de cartões, um player de música discreto e algumas decisões que não são muito comuns neste tipo de site. O resultado é um sítio que se parece comigo: direto, um pouco diferente e feito para durar.
+
+Está em português e inglês. Podes mudar de idioma no topo da página.
+
+## O que vais encontrar
+
+- **Projetos** — coisas que construí, de automação empresarial a ferramentas para mim.
+- **Certificações** — credenciais que tirei pelo caminho.
+- **Trajetória** — onde trabalhei e onde estudei.
+- **Dev logs** — notas sobre o que aprendi, experimentei e por vezes não correu como planeado.
+- **Playlist** — as bandas que me acompanham enquanto trabalho.
+- **Contacto** — se quiseres falar, é por aqui.
+
+## Metas e planos
+
+- Ter um sítio que sirva mesmo para mostrar trabalho, não só para "ter um portfolio".
+- Ir acrescentando projetos reais e histórias por trás deles, em vez de descrições genéricas.
+- Ligar o formulário de contacto a um serviço de email — hoje é apenas uma demonstração.
+- Manter tudo rápido, acessível e simples de atualizar.
+
+## Ver o projeto
+
+🌐 **https://pedrosousa-dev13.github.io/meu_portfolio/**
+
+O código está em https://github.com/PedroSousa-dev13/meu_portfolio.
+
+## Para quem quiser mexer no código
+
+Next.js 14, TypeScript e Tailwind CSS, com next-intl para os dois idiomas. O conteúdo todo vive em `src/lib/data.ts`; os textos de interface em `src/messages/`. O site é exportado como HTML estático e publicado no GitHub Pages através de `.github/workflows/deploy.yml`.
 
 ```bash
 npm ci
-npm run dev        # http://localhost:3000/pt
-npm run lint
-npm run build      # gera out/ (export estático)
+npm run dev       # http://localhost:3000/pt/
+npm run build     # gera a pasta out/ para deploy
 ```
 
-Para testar o build com o mesmo caminho do GitHub Pages:
-
-```bash
-NEXT_PUBLIC_BASE_PATH=/meu_portfolio npm run build
-```
-
-## Deploy (GitHub Pages)
-
-O deploy é automático por `.github/workflows/deploy.yml` em cada push para `main`. A build usa `output: 'export'`, `trailingSlash: true` e `basePath=/meu_portfolio`; o `public/.nojekyll` impede que o Jekyll ignore `out/_next/`.
-
-URL: **https://pedrosousa-dev13.github.io/meu_portfolio/**
-
-No GitHub: **Settings → Pages → Source: GitHub Actions**.
-
-## Personalização
-
-- **Conteúdo** (nome, projetos, certificações, dev logs, experiência, playlist): editar `src/lib/data.ts`. Os campos bilíngues usam `{ pt, en }`.
-- **Textos de interface**: editar `src/messages/pt.json` **e** `en.json` (mesmas chaves).
-- **Cores/tipografia**: tokens em `src/app/[locale]/globals.css` e `tailwind.config.js`.
-- **Logos das bandas**: `public/logos/carousel/*.png` (dark = vermelha, light = preta), mapeadas em `src/components/layout/BandLogo.tsx`.
-
-## Notas
-
-- O formulário de contacto é uma demonstração de UI (não envia email).
-- O player usa a API de IFrame do YouTube; requer ligação externa em tempo de execução.
-- Logotipos de bandas são marcas registadas — usados aqui apenas para identificação.
-
-## Licença
-
-MIT.
+Nota: o player usa a API do YouTube para áudio — a reprodução depende de ligação externa e da política de autoplay do browser.
