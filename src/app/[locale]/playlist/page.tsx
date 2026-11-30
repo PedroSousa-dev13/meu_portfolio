@@ -8,10 +8,9 @@ export function generateStaticParams() {
 import Link from 'next/link'
 import { getTranslations } from 'next-intl/server'
 import { ArrowLeft, ExternalLink, Music, Play, Skull } from 'lucide-react'
-import { playlist, metalBands } from '@/lib/data'
+import { playlist } from '@/lib/data'
 import { PageShell } from '@/components/blueprint/PageShell'
 import { Pill } from '@/components/blueprint/Pill'
-import { BandCarousel } from '@/components/layout/BandCarousel'
 
 export default async function PlaylistPage({
   params,
@@ -48,9 +47,6 @@ export default async function PlaylistPage({
               : 'The bands and tracks playing in the site\'s sound dock. Death metal, thrash, classic heavy metal — the development soundtrack.'}
           </p>
         </header>
-
-        {/* Bandas */}
-        <BandCarousel bands={metalBands} className="mb-12" />
 
         {/* Faixas */}
         <section>
