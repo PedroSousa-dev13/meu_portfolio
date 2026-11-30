@@ -155,44 +155,27 @@ export interface Certification {
   year: string
   status: 'active' | 'progress'
   credentialId?: string
-  glyph: 'aws' | 'azure' | 'english' | 'grad'
+  glyph: 'sql'
 }
 
 export const certifications: Certification[] = [
   {
     id: '1',
-    name: { pt: 'Inglês — C1 Advanced', en: 'English — C1 Advanced' },
-    issuer: 'Cambridge Assessment',
-    year: '2023',
+    name: { pt: 'SQL Intermédio · 4h', en: 'Intermediate SQL · 4h' },
+    issuer: 'DataCamp',
+    year: '2026',
     status: 'active',
-    credentialId: 'CAM-C1-345678',
-    glyph: 'english',
+    credentialId: '50,068,703',
+    glyph: 'sql',
   },
   {
     id: '2',
-    name: { pt: 'AWS Certified Solutions Architect', en: 'AWS Certified Solutions Architect' },
-    issuer: 'Amazon Web Services',
-    year: '2024',
+    name: { pt: 'Introdução ao SQL · 2h', en: 'Introduction to SQL · 2h' },
+    issuer: 'DataCamp',
+    year: '2026',
     status: 'active',
-    credentialId: 'AWS-SAA-123456',
-    glyph: 'aws',
-  },
-  {
-    id: '3',
-    name: { pt: 'Microsoft Azure Fundamentals (AZ-900)', en: 'Microsoft Azure Fundamentals (AZ-900)' },
-    issuer: 'Microsoft',
-    year: '2023',
-    status: 'active',
-    credentialId: 'MS-AZ900-789012',
-    glyph: 'azure',
-  },
-  {
-    id: '4',
-    name: { pt: 'AWS Developer Associate', en: 'AWS Developer Associate' },
-    issuer: 'Amazon Web Services',
-    year: '-',
-    status: 'progress',
-    glyph: 'grad',
+    credentialId: '50,050,180',
+    glyph: 'sql',
   },
 ]
 
@@ -557,10 +540,10 @@ export const playlist = [
   { id: '9LN_Yeob_9Q', label: 'Death — Story to Tell', band: 'Death' },
   { id: 'h8g5QsT-RSw', label: 'Death — Crystal Mountain', band: 'Death' },
   { id: 'cZnnb_53Bvw', label: 'Children of Bodom — Rebel Yell', band: 'Children of Bodom' },
-  { id: 'Xvi6xIkMPnA', label: 'Judas Priest — Breaking the Law', band: 'Judas Priest' },
-  { id: 'K4Tt2_FIFUw', label: 'Megadeth — Symphony of Destruction', band: 'Megadeth' },
-  { id: 'OeDGBk3VBwg', label: 'Iron Maiden — The Trooper', band: 'Iron Maiden' },
-  { id: 'RfW_gPjGm7E', label: 'Kreator — Violent Revolution', band: 'Kreator' },
+  { id: 'L397TWLwrUU', label: 'Judas Priest — Breaking the Law', band: 'Judas Priest' },
+  { id: 'vfpgpf6QVnI', label: 'Megadeth — Symphony of Destruction', band: 'Megadeth' },
+  { id: 'X4bgXH3sJ2Q', label: 'Iron Maiden — The Trooper', band: 'Iron Maiden' },
+  { id: '4ntwKzpX9Cg', label: 'Kreator — Violent Revolution', band: 'Kreator' },
 ]
 
 /** Bandas únicas da playlist, na ordem de aparição. */

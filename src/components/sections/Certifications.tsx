@@ -1,17 +1,14 @@
 'use client'
 
 import { useLocale, useTranslations } from 'next-intl'
-import { Cloud, GraduationCap, Languages } from 'lucide-react'
+import { Database } from 'lucide-react'
 import { certifications, pick, type Certification } from '@/lib/data'
 import { Section } from '@/components/blueprint/Section'
 import { Pill } from '@/components/blueprint/Pill'
 import { Reveal } from '@/components/blueprint/Reveal'
 
 const glyphs = {
-  aws: Cloud,
-  azure: Cloud,
-  english: Languages,
-  grad: GraduationCap,
+  sql: Database,
 } as const
 
 function CertRow({ cert, full }: { cert: Certification; full: boolean }) {

@@ -61,6 +61,7 @@ export function SoundDock() {
   // Posição actual dentro da ordem embaralhada
   const posRef = useRef(0)
   const indexRef = useRef(orderRef.current[0])
+  const errorCountRef = useRef(0)
 
   const [mounted, setMounted] = useState(false)
   const [ready, setReady] = useState(false)
@@ -117,10 +118,20 @@ export function SoundDock() {
                 return
               }
               const isPlaying = e.data === 1
+              if (isPlaying) errorCountRef.current = 0
               engine.playing = isPlaying
               setPlaying(isPlaying)
             },
-            onError: () => setVideoError(true),
+            onError: () => {
+              // Vídeo removido/região bloqueada: saltar automaticamente para a
+              // faixa seguinte, até esgotar a playlist (evita loop infinito).
+              errorCountRef.current += 1
+              if (errorCountRef.current <= playlist.length) {
+                loadTrackByDelta(1)
+              } else {
+                setVideoError(true)
+              }
+            },
           },
         })
         playerRef.current = player
@@ -148,6 +159,7 @@ export function SoundDock() {
     setError(false)
     setVideoError(false)
     setReady(false)
+    errorCountRef.current = 0
     setAttempt((a) => a + 1)
   }
 
