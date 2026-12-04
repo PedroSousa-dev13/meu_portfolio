@@ -55,21 +55,23 @@ export const projects: Project[] = [
     category: { pt: 'Experiência Web', en: 'Web Experience' },
     tags: ['React', 'Next.js', 'TypeScript', 'Canvas', 'Parallax', 'CSS', 'Acessibilidade'],
     status: 'active',
-    links: {},
+    links: {
+      demo: 'https://pedrosousa-dev13.github.io/ENTRE-O-SER-O-PARECER/',
+      github: 'https://github.com/PedroSousa-dev13/ENTRE-O-SER-O-PARECER',
+    },
   },
   {
     id: '1',
     title: 'LexGuard-AI',
     description: {
-      pt: 'Extensão de browser que deteta e mascara dados sensíveis (PII, financeiros, jurídicos e saúde) antes de chegarem aos servidores de IA. Processamento 100% local-first, sem dados saem do navegador.',
+      pt: 'Extensão de browser que deteta e mascara dados sensíveis (PII, financeiros, jurídicos e saúde) antes de chegarem aos servidores de IA. Processamento 100% local-first: nenhum dado sai do navegador.',
       en: 'Browser extension that detects and masks sensitive data (PII, financial, legal and health) before it reaches AI servers. 100% local-first processing, no data leaves the browser.',
     },
     category: { pt: 'Privacidade & IA', en: 'Privacy & AI' },
     tags: ['JavaScript', 'Browser Extension', 'Privacy', 'AI', 'Local-first'],
     status: 'active',
-    license: 'MIT',
     stars: 1,
-    links: {},
+    links: { github: 'https://github.com/PedroSousa-dev13/LexGuard-AI' },
   },
   {
     id: '3',
@@ -94,7 +96,20 @@ export const projects: Project[] = [
     category: { pt: 'IoT', en: 'IoT' },
     tags: ['Python', 'PostgreSQL', 'InfluxDB', 'MQTT', 'Node.js', 'Docker', 'JWT'],
     status: 'active',
-    links: {},
+    links: { github: 'https://github.com/PedroSousa-dev13/Moto-Guard-IoT' },
+  },
+  {
+    id: '10',
+    title: 'API_Verifier',
+    description: {
+      pt: 'App desktop em Rust (egui) que valida se os modelos de IA de vários providers estão realmente a funcionar com a chave — e não apenas listados em `/models`. Executa um probe com `max_tokens: 1` em paralelo por cada modelo, classifica respostas reais, erros de quota, chaves inválidas e cotas cheias, com histórico em SQLite, alertas desktop e exportação CSV/JSON.',
+      en: 'Rust (egui) desktop app that validates whether AI models from multiple providers actually work with your key — not just listed in `/models`. It runs a `max_tokens: 1` probe in parallel per model, classifies real responses, quota errors, invalid keys and exhausted allowances, with SQLite history, desktop alerts and CSV/JSON export.',
+    },
+    category: { pt: 'Dev Tools / IA', en: 'Dev Tools / AI' },
+    tags: ['Rust', 'egui', 'Tokio', 'SQLite', 'CSV/JSON'],
+    status: 'active',
+    stars: 0,
+    links: { github: 'https://github.com/PedroSousa-dev13/API_Verifier' },
   },
   {
     id: '5',
@@ -106,7 +121,7 @@ export const projects: Project[] = [
     category: { pt: 'Sistemas Distribuídos', en: 'Distributed Systems' },
     tags: ['C#', '.NET 9', 'Python', 'RabbitMQ', 'TCP/IP', 'Multithreading', 'Docker'],
     status: 'active',
-    links: {},
+    links: { github: 'https://github.com/PedroSousa-dev13/Sistemas_Distribuidos' },
   },
   {
     id: '6',
@@ -131,17 +146,17 @@ export const projects: Project[] = [
     category: { pt: 'API', en: 'API' },
     tags: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy'],
     status: 'active',
-    links: {},
+    links: { github: 'https://github.com/PedroSousa-dev13/TelemetryCore-API' },
   },
   {
     id: '8',
     title: 'Sistema de Gestão de Ativos e Telemetria de TI',
     description: {
-      pt: 'Solução corporativa para automatização de inventário e monitorização centralizada de postos de trabalho. App desktop em C# para extração de hardware (WMI/PnP, AnyDesk ID, periféricos) e verificação de presença online. API REST em ASP.NET Core (.NET 10) com autenticação DB-based e persistência transacional em MySQL 8.4. Dashboard web interativa em Blazor Server para consulta de ativos em tempo real e emissão de relatórios operacionais. Arquitetura em camadas (DDD simplificado) com cobertura de testes unitários/integração (xUnit) e orquestração com Docker Compose.',
-      en: 'Corporate solution for automated inventory and centralized workstation monitoring. C# desktop app for hardware extraction (WMI/PnP, AnyDesk ID, peripherals) and online presence verification. ASP.NET Core (.NET 10) REST API with DB-based authentication and transactional persistence in MySQL 8.4. Interactive Blazor Server web dashboard for real-time asset lookup and operational reporting. Layered architecture (simplified DDD) with unit/integration test coverage (xUnit) and Docker Compose orchestration.',
+      pt: 'Solução corporativa para automatização de inventário e monitorização centralizada de postos de trabalho. App desktop em C# para extração de hardware (WMI/PnP, AnyDesk ID, periféricos) e verificação de presença online. API REST em ASP.NET Core (.NET 10) com autenticação DB-based e persistência transacional em SQL Server 2022. Dashboard web interativa em Blazor Server para consulta de ativos em tempo real e emissão de relatórios operacionais. Arquitetura em camadas (DDD simplificado) com cobertura de testes unitários/integração (xUnit) e orquestração com Docker Compose.',
+      en: 'Corporate solution for automated inventory and centralized workstation monitoring. C# desktop app for hardware extraction (WMI/PnP, AnyDesk ID, peripherals) and online presence verification. ASP.NET Core (.NET 10) REST API with DB-based authentication and transactional persistence in SQL Server 2022. Interactive Blazor Server web dashboard for real-time asset lookup and operational reporting. Layered architecture (simplified DDD) with unit/integration test coverage (xUnit) and Docker Compose orchestration.',
     },
     category: { pt: 'Empresarial', en: 'Enterprise' },
-    tags: ['C#', '.NET 10', 'ASP.NET Core', 'Blazor Server', 'MySQL', 'Docker', 'WMI', 'xUnit'],
+    tags: ['C#', '.NET 10', 'ASP.NET Core', 'Blazor Server', 'SQL Server', 'Docker', 'WMI', 'xUnit'],
     status: 'active',
     featured: true,
     links: {},
@@ -200,8 +215,8 @@ export const devLogs: DevLog[] = [
       en: 'LinkedIn Auto-Apply — Application Automation in Rust',
     },
     excerpt: {
-      pt: 'App desktop nativo em Rust + egui para candidaturas Easy Apply no LinkedIn, com navegador real controlado por CDP. Atualmente em desenvolvimento ativo.',
-      en: 'Native desktop app in Rust + egui for LinkedIn Easy Apply automation, with a real browser controlled via CDP. Currently in active development.',
+      pt: 'App desktop nativo em Rust + egui para candidaturas Easy Apply no LinkedIn, com navegador real controlado por CDP. Já público no GitHub, em desenvolvimento ativo.',
+      en: 'Native desktop app in Rust + egui for LinkedIn Easy Apply automation, with a real browser controlled via CDP. Public on GitHub, in active development.',
     },
     body: {
       pt: `## O Projeto
@@ -231,7 +246,7 @@ Aplicação desktop nativa construída em **Rust + egui** que automatiza o proce
 | File Picker | Win32 API nativa (GetOpenFileNameW) |
 | Persistência | JSON atómico com backups .bak |
 | Build | Cargo + build.rs (ícone/metadata Windows) |
-| Testes | 40 unitários + 10 integração |
+| Testes | 68 unitários + 10 integração (78 no total) |
 
 ### Módulos
 
@@ -276,7 +291,7 @@ Native desktop application built in **Rust + egui** that automates the LinkedIn 
 | File Picker | Native Win32 API (GetOpenFileNameW) |
 | Persistence | Atomic JSON with .bak backups |
 | Build | Cargo + build.rs (Windows icon/metadata) |
-| Tests | 40 unit + 10 integration |
+| Tests | 68 unit + 10 integration (78 total) |
 
 ## Current Status
 
