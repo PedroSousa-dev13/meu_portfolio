@@ -56,8 +56,8 @@ export const projects: Project[] = [
     tags: ['React', 'Next.js', 'TypeScript', 'Canvas', 'Parallax', 'CSS', 'Acessibilidade'],
     status: 'active',
     links: {
-      demo: 'https://pedrosousa-dev13.github.io/ENTRE-O-SER-O-PARECER/',
-      github: 'https://github.com/PedroSousa-dev13/ENTRE-O-SER-O-PARECER',
+      demo: 'https://pedrosousa-dev13.github.io/projeto-entre-o-ser-o-parecer/',
+      github: 'https://github.com/PedroSousa-dev13/projeto-entre-o-ser-o-parecer',
     },
   },
   {
@@ -109,7 +109,7 @@ export const projects: Project[] = [
     tags: ['Rust', 'egui', 'Tokio', 'SQLite', 'CSV/JSON'],
     status: 'active',
     stars: 0,
-    links: { github: 'https://github.com/PedroSousa-dev13/API_Verifier' },
+    links: { github: 'https://github.com/PedroSousa-dev13/ferramentas-api-verifier' },
   },
   {
     id: '5',
@@ -121,7 +121,7 @@ export const projects: Project[] = [
     category: { pt: 'Sistemas Distribuídos', en: 'Distributed Systems' },
     tags: ['C#', '.NET 9', 'Python', 'RabbitMQ', 'TCP/IP', 'Multithreading', 'Docker'],
     status: 'active',
-    links: { github: 'https://github.com/PedroSousa-dev13/Sistemas_Distribuidos' },
+    links: { github: 'https://github.com/PedroSousa-dev13/projeto-sistemas-distribuidos' },
   },
   {
     id: '6',
@@ -146,7 +146,7 @@ export const projects: Project[] = [
     category: { pt: 'API', en: 'API' },
     tags: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy'],
     status: 'active',
-    links: { github: 'https://github.com/PedroSousa-dev13/TelemetryCore-API' },
+    links: { github: 'https://github.com/PedroSousa-dev13/projeto-telemetrycore-api' },
   },
   {
     id: '8',
